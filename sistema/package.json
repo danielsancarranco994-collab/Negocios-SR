@@ -1,0 +1,13 @@
+{
+  "name": "sistema-de-ventas-eliu",
+  "version": "1.0.0",
+  "description": "Sistema de ventas con catálogo de productos, carrito, registro de clientes, calificaciones y panel administrativo de ganancias y pérdidas diarias.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+
